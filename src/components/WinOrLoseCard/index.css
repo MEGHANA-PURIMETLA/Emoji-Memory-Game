@@ -1,0 +1,40 @@
+/* Write your code here. */
+.result-container {
+  width: 90%;
+  max-width: 800px;
+  margin-top: 50px;
+  background-color: #ffffff33;
+  border: 1px solid #ffffff30;
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.result-container h1 {
+  color: #ffffff;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.result-container p {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.result-container button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #ffce27;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.result-img {
+  width: 250px;
+}

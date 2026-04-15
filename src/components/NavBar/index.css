@@ -1,0 +1,36 @@
+/* Write your code here. */
+.nav-bar {
+  width: 100%;
+  padding: 15px 30px;
+  background-color: #ffffff33;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 40px;
+}
+
+.logo-container p {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.scores {
+  display: flex;
+  gap: 20px;
+}
+
+.scores p {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+}
